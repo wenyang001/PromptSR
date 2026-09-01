@@ -1,0 +1,13 @@
+numpy>=1.17
+opencv-python
+Pillow
+pyyaml
+scipy
+tb-nightly
+torch>=1.7
+torchvision
+tqdm
+
+# optional, only needed for the corresponding feature:
+#   lmdb   -- `io_backend: lmdb` in the option files
+#   wandb  -- `logger: wandb: project:` in the option files

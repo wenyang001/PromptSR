@@ -1,0 +1,29 @@
+# datasets, experiments and results
+datasets/*
+!datasets/README.md
+experiments/
+results/
+tb_logger/
+
+# model weights and archives
+# the six released checkpoints under pretrained_models/ are tracked on purpose
+*.pth
+*.pt
+!pretrained_models/*.pth
+*.tar
+*.zip
+
+# python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+
+# editors / os
+.DS_Store
+.idea/
+.vscode/
