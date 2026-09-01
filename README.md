@@ -102,14 +102,6 @@ PSNR / SSIM on the Y channel of YCbCr.
 | PromptSR | x4 | 779K | 32.61 / 0.8999 | 28.94 / 0.7892 | 27.77 / 0.7435 | 27.02 / 0.8116 | 31.50 / 0.9198 |
 | PromptSR\* | x4 | 998K | 32.65 / 0.9001 | 28.95 / 0.7895 | 27.79 / 0.7441 | 27.07 / 0.8134 | 31.57 / 0.9205 |
 
-<p align="center"><img width="800" src="figures/visual_urban100.png"></p>
-<p align="center"><img width="800" src="figures/visual_manga109.png"></p>
-
-LAM analysis, showing that PromptSR activates a noticeably wider range of pixels than the compared
-methods:
-
-<p align="center"><img width="800" src="figures/lam.png"></p>
-
 ## Citation
 
 ```bibtex
