@@ -7,8 +7,6 @@ Super-Resolution"**, *IEEE Transactions on Multimedia (TMM)*, vol. 28, pp. 2564â
 
 Wenyang Liu, Chen Cai, Jianjun Gao, Kejun Wu, Yi Wang, Kim-Hui Yap, Lap-Pui Chau
 
-<p align="center"><img width="620" src="figures/psnr_params.png"></p>
-
 ## Introduction
 
 Window-based self-attention makes lightweight SR Transformers efficient, but it also locks each
