@@ -26,6 +26,7 @@ The building block is the **Cascade Prompting Block (CPB)**, which chains three 
 Anchor prompts are also carried over between consecutive CPBs through a weighted update (α), which
 keeps the global context consistent across the network.
 
+<p align="center"><img width="900" src="figures/motivation.png"></p>
 <p align="center"><img width="900" src="figures/overview.png"></p>
 
 ## Models
